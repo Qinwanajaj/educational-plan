@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الخطة العثمانية — موشن جرافيك</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Amiri+Quran&display=swap">
+<style>
+:root{--t:#3eb2af;--g:#ffd27c;--k:#2a3030;--w:#ffffff;--bg:#fff1d7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{margin:0;height:100%;background:#2a3030;overflow:hidden}
+body{display:flex;align-items:center;justify-content:center}
+#box{position:relative;overflow:hidden;flex:none}
+#st{position:absolute;top:0;left:0;width:1080px;height:1920px;transform-origin:0 0;background:var(--bg);color:var(--k);font:400 48px/1.7 'Greta Text Arabic','Noto Naskh Arabic',serif;cursor:pointer}
+p{margin:0}
+.sc{position:absolute;inset:0;padding:150px 90px 170px;display:none;flex-direction:column;justify-content:center;gap:36px;text-align:center}
+.sc.on{display:flex;animation:fi .6s both}
+@keyframes fi{from{opacity:0}}
+.T{font:700 92px/1.35 'Aref Ruqaa',serif}
+.h{color:var(--t);font-weight:700;font-size:1.22em}
+.big{font:700 130px/1.1 'Aref Ruqaa',serif;display:block}
+.c{background:var(--t);color:var(--w);border-radius:36px;padding:36px 44px;box-shadow:0 14px 34px rgba(42,48,48,.16)}
+.c.g{background:var(--g);color:var(--k)}
+.c.w{background:var(--w);color:var(--k)}
+.c b{font-size:1.25em}
+.rw{display:flex;align-items:center;gap:36px;text-align:right}
+.rw b{font:700 64px/1.3 'Aref Ruqaa',serif;display:block}
+.sp{border-right:22px solid var(--t);text-align:right}.sp.y{border-right-color:var(--g)}
+.ab{flex:none;width:130px;height:130px;border-radius:50%;background:var(--t);color:var(--w);font:700 84px/130px sans-serif;text-align:center}
+.ab.g{background:var(--g);color:var(--k)}
+.q{font:400 62px/2.2 'Amiri Quran',serif}
+.gr{display:grid;grid-template-columns:1fr 1fr;gap:24px}.gr3{grid-template-columns:repeat(3,1fr)}
+.lb{display:flex;justify-content:space-between;font-size:40px}
+.pp{display:flex;gap:20px;justify-content:center}
+.pp i{width:96px;height:132px;background:var(--w);border-radius:14px;border-top:14px solid var(--t);box-shadow:0 8px 20px rgba(42,48,48,.14)}
+#pg{display:grid;grid-template-columns:repeat(10,1fr);gap:14px}
+#pg i{aspect-ratio:3/4;background:var(--w);border-radius:10px;display:flex;align-items:center;justify-content:center;font:700 34px 'Noto Naskh Arabic',serif;font-style:normal;box-shadow:0 6px 14px rgba(42,48,48,.14)}
+.br{display:flex;align-items:center;gap:24px;font-size:44px}
+.br span{width:210px;text-align:right}
+.br u{flex:1;display:block;height:56px}
+.b{height:100%;background:var(--t);border-radius:14px}
+.br strong{width:250px;text-align:left;font:700 80px/1 'Aref Ruqaa',serif;color:var(--t)}
+.br small{font:400 40px 'Noto Naskh Arabic',serif;color:var(--k)}
+.on .a{animation:up .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+.on .z{animation:zm .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+.on .s{animation:sl .9s ease both;animation-delay:var(--d,0s)}
+.on .dn{animation:dn 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+.on .b{transform-origin:right;animation:gr 1.2s ease both;animation-delay:var(--d,0s)}
+.on .kb{animation:kb 9s linear both}
+.on #pg i{animation:lit 1.1s forwards;animation-delay:var(--d,0s)}
+@keyframes up{from{opacity:0;transform:translateY(60px)}}
+@keyframes zm{from{opacity:0;transform:scale(.7)}}
+@keyframes sl{from{opacity:0;transform:translateX(120px)}}
+@keyframes dn{from{opacity:0;transform:translateY(-240px)}}
+@keyframes gr{from{transform:scaleX(0)}}
+@keyframes kb{to{transform:scale(1.06)}}
+@keyframes lit{0%,80%{background:var(--t);color:var(--w);transform:scale(1.12)}100%{background:var(--w);color:var(--k)}}
+.paused,.paused *{animation-play-state:paused!important}
+#ctl{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);display:flex;justify-content:center;gap:14px;z-index:5}
+#ctl button{width:52px;height:52px;border-radius:50%;border:0;background:#3eb2af;color:#fff;font-size:22px}
+#pr{position:fixed;bottom:0;right:0;height:6px;width:0;background:#3eb2af;z-index:5}
+</style></head><body>
+<div id="box"><div id="st">
+
+<section class="sc">
+<div class="pp"></div>
+<div class="T a" style="font-size:108px;--d:.3s">نظرية التكرار العكسي المتفرِّق</div>
+<div class="T h z" style="font-size:124px;--d:1s">الخطة العثمانية</div>
+<p class="a" style="--d:2s">«كيف نحفظ الوِرد من آخره… ثم نُسمّعه من أوله؟»</p>
+</section>
+
+<section class="sc">
+<div class="T a">الفكرة الأساسية</div>
+<div class="c w rw s" style="--d:.5s"><div class="ab">↑</div><div><b>الحفظ</b>يبدأ بمقدار بسيط يوميًا من <span class="h">آخر</span> الوِرد صعودًا إلى <span class="h">أوَّله</span></div></div>
+<div class="c w rw s" style="--d:2.5s"><div class="ab g">↓</div><div><b>التسميع التراكمي</b>إعادة كل مقدار تم حفظه بصورة تنازلية، من <span class="h">أوَّله</span> إلى <span class="h">آخره</span></div></div>
+<p class="a" style="--d:4.5s">يزيد المقدار يومًا بعد يوم، أو شهرًا بعد شهر، أو كل فترة حسب <span class="h">خطة الوِرد</span></p>
+</section>
+
+<section class="sc">
+<div class="T a">ما هي <span class="h">خطة الوِرد</span>؟</div>
+<div class="c w a" style="--d:.5s">خطة يتم فيها تحديد <b>الهدف الكمِّي من الأجزاء</b> و<b>مقدار الحفظ اليومي</b></div>
+<p class="a" style="--d:2s">أمثلة الهدف</p>
+<div class="gr"><div class="c z" style="--d:2.6s">جزء بجزء</div><div class="c z" style="--d:3.1s"><b>٥</b> أجزاء بـ<b>٥</b></div><div class="c z" style="--d:3.6s"><b>١٠</b> أجزاء بـ<b>١٠</b></div><div class="c z" style="--d:4.1s">الأجزاء الثلاثون معًا</div></div>
+<p class="a" style="--d:6s">أمثلة المقدار اليومي</p>
+<div class="gr gr3"><div class="c g z" style="--d:6.6s"><b>صفحة</b></div><div class="c g z" style="--d:7.1s"><b>صفحتان</b></div><div class="c g z" style="--d:7.6s"><b>خمس</b> صفحات</div></div>
+</section>
+
+<section class="sc">
+<div class="T a">مثال تطبيقي</div>
+<div class="c w a" style="--d:.4s;text-align:right"><div>خطة الوِرد: <span class="h">جزء بجزء</span></div><div>حجم الجزء في المثال: <span class="h">٢٠</span> صفحة</div><div>الحفظ اليومي: <b>صفحتان</b></div></div>
+<p class="a" style="--d:1.2s">يبدأ المثال بالجزء الأول، ويُختار أول مقدار من آخر صفحتين في الجزء</p>
+<div class="lb a" style="--d:1.6s"><span>بداية الجزء</span><span>نهاية الجزء</span></div>
+<div id="pg" class="a" style="--d:1.6s"></div>
+</section>
+
+<section class="sc">
+<div class="T a">اليوم الأول</div>
+<p class="a" style="--d:.5s">يبدأ الحفظ من آخر صفحتين في الجزء، من قوله تعالى:</p>
+<div class="c w q z" style="--d:1.2s"><div class="kb">«وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ»</div></div>
+<div class="c a" style="--d:4s">مقدار الحفظ: <b>صفحتان</b></div>
+</section>
+
+<section class="sc">
+<div class="T a">اليوم الأول</div>
+<p class="a" style="--d:.5s">وينتهي المقدار عند قوله تعالى:</p>
+<div class="c w q z" style="--d:1.2s"><div class="kb">«تِلْكَ أُمَّةٌ قَدْ خَلَتْ لَهَا مَا كَسَبَتْ وَلَكُمْ مَا كَسَبْتُمْ وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ»</div></div>
+</section>
+
+<section class="sc">
+<div class="T a">اليوم الأول</div>
+<div class="c z" style="--d:.5s">مقدار الحفظ<span class="big">٢</span>صفحتان</div>
+<div class="ab g a" style="--d:2s;margin:0 auto">↓</div>
+<div class="c g z" style="--d:2.8s">ثم التسميع النهائي للمقدار المحفوظ<span class="big">٢</span>صفحتان</div>
+</section>
+
+<section class="sc">
+<div class="T a">اليوم الثاني</div>
+<p class="a" style="--d:.5s">يبدأ الحفظ من قوله تعالى:</p>
+<div class="c w q z" style="--d:1.2s"><div class="kb">«وَقَالَتِ الْيَهُودُ لَيْسَتِ النَّصَارَى عَلَى شَيْءٍ وَقَالَتِ النَّصَارَى لَيْسَتِ الْيَهُودُ عَلَى شَيْءٍ»</div></div>
+<p class="a" style="--d:4s">إلى آخر الآية</p>
+</section>
+
+<section class="sc">
+<div class="T a">اليوم الثاني</div>
+<p class="a" style="--d:.5s">وينتهي المقدار عند قوله تعالى:</p>
+<div class="c w q z" style="--d:1.2s"><div class="kb">«وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ»</div></div>
+<p class="a" style="--d:4s">إلى آخر الآية</p>
+</section>
+
+<section class="sc">
+<div class="T a">ضمّ المقدارين</div>
+<div class="c g dn" style="--d:1.4s">اليوم الثاني · مقدار جديد: <b>صفحتان</b><div class="q" style="font-size:54px;line-height:1.9">يبدأ من «وَقَالَتِ الْيَهُودُ»</div></div>
+<div class="ab a" style="--d:3s;margin:0 auto">↓</div>
+<div class="c z" style="--d:.3s">اليوم الأول · <b>صفحتان</b><div class="q" style="font-size:54px;line-height:1.9">ينتهي عند «تِلْكَ أُمَّةٌ»</div></div>
+<div class="c w a" style="--d:4.6s">التسميع النهائي بصورة تنازلية: <span class="h">أربع صفحات</span></div>
+</section>
+
+<section class="sc">
+<div class="T a">التراكم اليومي</div>
+<p class="a" style="--d:.3s">مقدار التسميع النهائي</p>
+<div class="br a" style="--d:.8s"><span>اليوم الأول</span><u><div class="b" style="--d:1s;width:10%;opacity:.55"></div></u><strong>٢ <small>صفحات</small></strong></div>
+<div class="br a" style="--d:1.6s"><span>اليوم الثاني</span><u><div class="b" style="--d:1.8s;width:20%;opacity:.7"></div></u><strong>٤ <small>صفحات</small></strong></div>
+<div class="br a" style="--d:2.4s"><span>اليوم الثالث</span><u><div class="b" style="--d:2.6s;width:30%;opacity:.85"></div></u><strong>٦ <small>صفحات</small></strong></div>
+<div class="a" style="--d:3.2s;font-size:64px;line-height:1">⋮</div>
+<div class="br a" style="--d:4s"><span>اليوم الأخير</span><u><div class="b" style="--d:4.2s;width:100%;background:var(--g)"></div></u><strong>٢٠ <small>صفحة</small></strong></div>
+<p class="a" style="--d:6s">يزيد بمعدل صفحتين يوميًا حتى يشمل الجزء كاملًا في جلسة واحدة</p>
+<div class="c g a" style="--d:8s;font-size:40px;line-height:1.6">استنتاج حسابي من المثال: الوصول إلى ٢٠ صفحة بزيادة صفحتين يوميًا يعني عشرة مقادير يومية</div>
+</section>
+
+<section class="sc">
+<div class="T a">الخلاصة</div>
+<div class="c w sp s" style="--d:.4s"><b>الحفظ:</b> من <span class="h">آخر</span> الوِرد إلى <span class="h">أوَّله</span></div>
+<div class="c w sp y s" style="--d:1.4s"><b>التسميع التراكمي:</b> من <span class="h">أوَّله</span> إلى <span class="h">آخره</span></div>
+<div class="c w sp s" style="--d:2.4s"><b>مقدار الحفظ الجديد</b> في المثال: صفحتان يوميًا</div>
+<div class="c w sp y s" style="--d:3.4s"><b>مقدار التسميع النهائي:</b> يزيد صفحتين يوميًا حتى يبلغ ٢٠ صفحة</div>
+<div class="T a" style="--d:5.2s;font-size:68px">«خطة واضحة، وحفظ متدرّج، وتسميع تراكمي»</div>
+<div class="pp"></div>
+</section>
+
+</div></div>
+<div id="ctl"><button id="pp" aria-label="إيقاف / تشغيل"></button><button id="rp" aria-label="إعادة">↻︎</button></div>
+<div id="pr"></div>
+<script>
+const D=[6,11,13,13,10,10,7,10,10,12,14,11],T=D.reduce((a,b)=>a+b),
+S=[...document.querySelectorAll('.sc')],st=document.getElementById('st'),bx=document.getElementById('box'),
+pr=document.getElementById('pr'),pp=document.getElementById('pp'),
+ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const g=document.getElementById('pg');
+for(let i=1;i<=20;i++){const e=document.createElement('i');e.textContent=ar(i);e.style.setProperty('--d',(2.4+Math.floor((20-i)/2)*.9)+'s');g.append(e)}
+document.querySelectorAll('.pp').forEach(p=>{for(let k=0;k<5;k++){const i=document.createElement('i');i.className='a';i.style.setProperty('--d',k*.15+'s');p.append(i)}});
+function fit(){const s=Math.min(innerWidth/1080,innerHeight/1920);st.style.transform='scale('+s+')';bx.style.width=1080*s+'px';bx.style.height=1920*s+'px'}
+addEventListener('resize',fit);fit();
+let t=0,cur=-1,run=true,last=performance.now();
+function show(i){S.forEach(s=>s.classList.remove('on'));void st.offsetWidth;S[i].classList.add('on');cur=i}
+function sync(){st.classList.toggle('paused',!run);pp.textContent=run?'❚❚':'▶︎'}
+function tick(n){const dt=Math.min((n-last)/1e3,.1);last=n;
+ if(run){t+=dt;if(t>=T){t=T;run=false;sync()}}
+ let a=0,i=0;while(i<D.length-1&&t>=a+D[i]){a+=D[i];i++}
+ if(i!==cur)show(i);pr.style.width=t/T*100+'%';requestAnimationFrame(tick)}
+function go(){if(t>=T){t=0;cur=-1}run=!run;sync()}
+pp.onclick=e=>{e.stopPropagation();go()};st.onclick=go;
+document.getElementById('rp').onclick=e=>{e.stopPropagation();t=0;cur=-1;run=true;sync()};
+sync();requestAnimationFrame(tick);
+</script></body></html>
